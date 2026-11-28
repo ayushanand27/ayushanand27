@@ -1,6 +1,6 @@
 # Hi, I'm Ayush 👋
 
-**I build AI products and ship them live. I'm eager to work on new projects, and open to collaborate, contribute and join teams that deliver.**
+**I build AI agents, and the checks that prove they did the job right.** Eager to work on new projects, and open to collaborate, contribute and join teams that deliver.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
@@ -13,12 +13,18 @@
 
 B.Tech CSE (IoT & Intelligent Systems), Manipal University Jaipur (CGPA 9.17, graduating May 2027).
 
-[LinkedIn](https://linkedin.com/in/ayush-anand-457569221) · ayushanandchoudhary543@gmail.com
+[Portfolio](https://ayushanand27.github.io) · [LinkedIn](https://linkedin.com/in/ayush-anand-457569221) · ayushanandchoudhary543@gmail.com
+
+## RL environments and agents
+
+- **[Deletion-Check Gym](https://github.com/ayushanand27/deletion-check-gym)**: an RL environment where an agent decides if a user's account deletion is really complete. A verifier checks the answer against the evidence, and the reward catches agents that try to cheat. 68 tests.
+- **[Deletion-audit agent](https://github.com/ayushanand27/hackerank_orchestrate_2026)**: HackerRank Orchestrate (Oct 2026), final rank #260 of 4,094. A rule engine decides; an LLM reviewer can only confirm or flag.
+- **[pipeline-medic](https://github.com/ayushanand27/pipeline-medic)**: when a CI build fails, it reads the logs, finds the cause, checks the fix and opens a pull request.
 
 ## Featured
 
-- **[SMRA](https://github.com/ayushanand27/SMRA)**: stock research assistant that routes questions to SQL, RAG and web agents. Docker, 86 tests, CI.
 - **[leakkill](https://github.com/ayushanand27/leakkill)**: leaked a key? Find it, check if it is live and revoke it in one command. Zero dependencies, on PyPI.
+- **[SMRA](https://github.com/ayushanand27/SMRA)**: stock research assistant that routes questions to SQL, RAG and web agents. Docker, 86 tests, CI.
 - **[Nirdesh](https://github.com/ayushanand27/nirdesh)** · **[AI Interview Bot](https://github.com/ayushanand27/AI-interview-bot)** · **[SameAsk](https://github.com/ayushanand27/SameAsk)**: deployed apps with live links below.
 
 ## Experience
@@ -60,4 +66,4 @@ Full list on [LinkedIn](https://linkedin.com/in/ayush-anand-457569221).
 - **Frontend:** React, Next.js, Tailwind CSS, Vite
 - **Backend and data:** Node.js, Express, FastAPI, Prisma, MySQL, PostgreSQL, Redis, JWT, Google OAuth
 - **Tools:** Git, GitHub Actions, Docker, AWS EC2, Azure, Vitest, pytest
-- **AI:** LLM integration, RAG, AI agents
+- **AI:** AI agents, tool use, RL environments, verifiers, reward design, LLM evaluation, RAG
